@@ -27,8 +27,8 @@ Siga os passos simples abaixo para rodar o projeto localmente. Como estamos util
 
 1.  **Clone o repositório:**
     ```bash
-    git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
-    cd NOME-DO-REPOSITORIO
+    git clone https://github.com/leandrohirt-dev/video_zipfile.git
+    cd video_zipfile
     ```
 
 2.  **Execute os scripts na ordem sugerida:**
