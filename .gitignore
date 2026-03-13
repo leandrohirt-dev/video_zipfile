@@ -1,0 +1,22 @@
+# ==========================================
+# Arquivos gerados pelos scripts do projeto
+# ==========================================
+dados.txt
+relatorio.txt
+pacote_normal.zip
+pacote_comprimido.zip
+arquivos_extraidos/
+
+# ==========================================
+# Arquivos de Sistema Operacional
+# ==========================================
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# IDEs e Editores de Código
+# ==========================================
+.vscode/
+.idea/
+__pycache__/
+*.pyc
